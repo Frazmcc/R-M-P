@@ -66,7 +66,12 @@
 <label for="photo">Photo (JPEG, PNG or WebP; max 6 MB)</label><input class="text-field" id="photo" name="photo" type="file" accept="image/jpeg,image/png,image/webp" required><p class="field-hint">On your phone, you can choose an existing photo. Images are converted to WebP before storage.</p>
 <input class="honey" tabindex="-1" autocomplete="off" name="website" aria-hidden="true" type="text">
 <label class="check"><input id="agree" name="agree" type="checkbox" value="true" required> I am 18 or over, own this image, have permission to publish it and confirm it does not show an identifiable person or illegal content.</label>
-<button id="upload-submit" class="btn" type="submit">SUBMIT FOR APPROVAL →</button><p id="upload-status" role="status" aria-live="polite"></p></form>
+<fieldset>
+<legend>Chip in for the loo roll? 🧻</legend>
+<p class="field-hint">Either choice submits your photo for approval. Yes also opens Ko-fi in a new tab for an optional tip.</p>
+<button id="upload-submit" class="btn" type="submit">No, just upload</button>
+<button id="upload-with-tip" class="btn secondary" type="submit">Yes, upload and open Ko-fi</button>
+</fieldset><p id="upload-status" role="status" aria-live="polite"></p></form>
 <div class="notice"><strong>Community rule:</strong> No nudity, identifiable people, harassment, illegal content or personal information. Images may be removed without notice. We do not publish your photo until a moderator approves it.</div>
 </div></section>
 <section class="panel page" id="how-page" hidden><h2>HOW RATE MY POO WORKS</h2><div class="inner">
