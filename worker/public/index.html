@@ -68,9 +68,10 @@
 <label class="check"><input id="agree" name="agree" type="checkbox" value="true" required> I am 18 or over, own this image, have permission to publish it and confirm it does not show an identifiable person or illegal content.</label>
 <fieldset>
 <legend>Chip in for the loo roll? 🧻</legend>
-<p class="field-hint">Either choice submits your photo for approval. Yes also opens Ko-fi in a new tab for an optional tip.</p>
+<p class="field-hint">All three options submit your photo for approval. Choosing a tip service opens it in a new tab.</p>
 <button id="upload-submit" class="btn" type="submit">No, just upload</button>
-<button id="upload-with-tip" class="btn secondary" type="submit">Yes, upload and open Ko-fi</button>
+<button id="upload-with-tip" data-tip-url="https://ko-fi.com/ratemypoo" class="btn secondary" type="submit">Yes, open Ko-fi</button>
+<button class="btn secondary" type="submit" data-tip-url="https://buymeacoffee.com/ratemypoo">Yes, open Buy Me a Coffee</button>
 </fieldset><p id="upload-status" role="status" aria-live="polite"></p></form>
 <div class="notice"><strong>Community rule:</strong> No nudity, identifiable people, harassment, illegal content or personal information. Images may be removed without notice. We do not publish your photo until a moderator approves it.</div>
 </div></section>
@@ -118,6 +119,6 @@
 <section class="panel"><h2>POO-O-METER</h2><div class="inner meter"><strong id="total-count">—</strong><span>approved submissions</span></div></section>
 <section class="panel"><h2>NO ADS. NO NONSENSE.</h2><div class="inner"><p>All the charm of the early web. None of the flashing banners or pop-ups.</p><p class="tiny" id="api-status">Checking website connection…</p></div></section></aside>
 </div>
-<footer class="foot">RATE MY POO • AN AD-FREE REVIVAL • <button data-page="how">HOW IT WORKS</button> • <button data-page="guidelines">COMMUNITY GUIDELINES</button> • <button data-page="about">ABOUT &amp; PRIVACY</button> • <a href="https://ko-fi.com/ratemypoo">Chip in for the loo roll 🧻</a> • <button data-page="admin">MODERATOR</button></footer>
+<footer class="foot">RATE MY POO • AN AD-FREE REVIVAL • <button data-page="how">HOW IT WORKS</button> • <button data-page="guidelines">COMMUNITY GUIDELINES</button> • <button data-page="about">ABOUT &amp; PRIVACY</button> • Chip in for the loo roll 🧻: <a href="https://ko-fi.com/ratemypoo">Ko-fi</a> or <a href="https://buymeacoffee.com/ratemypoo">Buy Me a Coffee</a> • <button data-page="admin">MODERATOR</button></footer>
 <script src="./config.js"></script><script src="./static/site.js" defer></script>
 </body></html>

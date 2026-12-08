@@ -256,19 +256,20 @@ $("#upload-form").addEventListener("submit",async event=>{
   if(!API){status.textContent="The upload server is not connected.";return;}
   const file=$("#photo").files[0];
   if(!file || file.size>6*1024*1024){status.textContent="Choose an image smaller than 6 MB.";return;}
-  const tipButton = $("#upload-with-tip");
+  const submitButtons = form.querySelectorAll('button[type="submit"]');
   if (button.disabled) return;
-  if (event.submitter === tipButton) {
-    window.open("https://ko-fi.com/ratemypoo", "_blank", "noopener,noreferrer");
+  const tipUrl = event.submitter?.dataset.tipUrl;
+  if (tipUrl) {
+    window.open(tipUrl, "_blank", "noopener,noreferrer");
   }
-  button.disabled = tipButton.disabled = true;
+  submitButtons.forEach(control => { control.disabled = true; });
   status.textContent="Uploading securely…";
   try{
     const result=await request("/api/upload",{method:"POST",body:new FormData(form)});
     status.textContent=result.message+" Reference #"+result.id;
     form.reset();
   }catch(err){status.textContent=err.message;}
-  finally{button.disabled = tipButton.disabled = false;}
+  finally{submitButtons.forEach(control => { control.disabled = false; });}
 });
 $("#search").addEventListener("input",()=>{if(["new","top","bottom","featured"].includes(state.page))loadEntries().catch(e=>alertMessage(e.message,true));});
 // Translate old #section bookmarks once, then keep the public address bar
