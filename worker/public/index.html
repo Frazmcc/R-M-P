@@ -1,124 +1,55 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#462713">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=1">
-<link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg?v=1">
-<link rel="apple-touch-icon" href="/favicon-32.png?v=1">
-<meta name="description" content="Rate My Poo is back! Rate funny poo photos from 1 to 10, browse Top 20 rankings and submit your own photo for approval. Free, ad-free, no account needed.">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#073e35">
+<title>Merry Christmas &amp; Happy Holidays | Rate My Poo</title>
+<meta name="description" content="The Rate My Poo moderators are taking a festive break. Thank you for all your poos this year. See you in 2027!">
 <link rel="canonical" href="https://www.rate-my-poo.com/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Rate My Poo">
-<meta property="og:title" content="Rate My Poo | Vote for the Best Poo Photos">
-<meta property="og:description" content="The classic internet poo-rating experience returns. Vote 1–10, see the Top 20 and submit a photo for moderation. Free and ad-free.">
-<meta property="og:url" content="https://www.rate-my-poo.com/">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Rate My Poo | The Classic Poo Rating Website">
-<meta name="twitter:description" content="Browse, vote and submit the internet's funniest poo photos. Free, ad-free and no login.">
-<title>Rate My Poo | Rate &amp; Submit Funny Poo Photos</title>
-<link rel="stylesheet" href="./static/site.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://www.rate-my-poo.com/#website",
-      "url": "https://www.rate-my-poo.com/",
-      "name": "Rate My Poo",
-      "description": "A free, ad-free website for submitting and rating funny poo photos.",
-      "inLanguage": "en-GB"
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://www.rate-my-poo.com/#webpage",
-      "url": "https://www.rate-my-poo.com/",
-      "name": "Rate My Poo | Rate & Submit Funny Poo Photos",
-      "isPartOf": {"@id": "https://www.rate-my-poo.com/#website"},
-      "description": "Browse, rate and submit poo photos. User submissions are reviewed before publication.",
-      "inLanguage": "en-GB"
-    }
-  ]
-}
-</script>
+<link rel="icon" href="/favicon.svg?v=1">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:18px;color:#fff6df;text-align:center;background-color:#06372f;background-image:radial-gradient(#fff9 1px,transparent 1.5px),radial-gradient(#fff5 1px,transparent 2px),radial-gradient(ellipse at top,#166356,transparent 73%);background-size:83px 93px,57px 67px,100% 100%;background-position:0 0,20px 9px,0 0;font:clamp(16px,2.4vw,19px)/1.5 Arial,sans-serif}
+main{width:min(100%,690px);background:#074237;border:1px solid #e7c27a;outline:1px solid #e7c27a88;outline-offset:6px;border-radius:26px;box-shadow:0 16px 60px #00221d99;padding:clamp(22px,4vh,44px) 14px}
+header{font:bold clamp(22px,4vw,29px) Georgia,serif;color:#ffd581}
+header span{font-size:.6em;vertical-align:middle;margin:0 .7em}
+svg{display:block;margin:8px auto 4px;width:min(100%,440px);height:auto}
+h1{font:bold clamp(28px,7.5vw,62px)/1.06 Georgia,serif;letter-spacing:-.04em;margin:0}
+h1 span{display:block;color:#ffda8b;font-size:.81em;font-style:italic;margin-top:5px}
+p{margin:0 auto;max-width:32em;text-wrap:balance}
+hr{border:0;width:80px;height:2px;background:#e76054;margin:clamp(17px,3vh,28px) auto}
+footer{margin-top:20px;color:#ffda8b;font:bold clamp(22px,4vw,30px) Georgia,serif}
+</style>
 </head>
 <body>
-<header class="masthead"><div class="shell mast-inner"><a class="logo" href="/" data-page="home">💩 <span>Rate My Poo!<small>THE INTERNET'S STRANGEST CLASSIC RETURNS</small></span></a><div class="sticker">EST. 2000s<br>100% AD-FREE</div><button id="mobile-menu-toggle" class="mobile-menu-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Open navigation"><span aria-hidden="true" class="menu-symbol">☰</span><span>MENU</span></button></div></header>
-<nav class="nav" aria-label="Main menu"><div class="shell" id="nav">
-<button data-page="home">RATE A POO</button><button data-page="top">TOP 20</button><button data-page="bottom">BOTTOM 20</button><button data-page="featured">STAFF FAVOURITES</button><button data-page="new">LATEST</button><button data-page="upload">SUBMIT YOUR POO</button><button data-page="how">HOW IT WORKS</button><button data-page="guidelines">GUIDELINES</button><button data-page="about">ABOUT</button>
-</div></nav>
-<nav class="mobile-quick-nav" aria-label="Quick navigation">
-<button data-page="home" type="button"><span aria-hidden="true">🎯</span><span>Rate</span></button>
-<button data-page="top" type="button"><span aria-hidden="true">🏆</span><span>Top 20</span></button>
-<button data-page="upload" type="button"><span aria-hidden="true">📸</span><span>Submit</span></button>
-</nav>
-<div class="shell columns">
 <main>
-<div id="message" role="status" class="message" hidden></div>
-<section class="panel page" id="home-page"><h2>RATE THIS POO!</h2><div class="inner"><p class="eyebrow">You be the judge</p><h1>Beauty is in the eye of the beholder.</h1><p>Give the latest contender a rating from 1 (awful) to 10 (magnificent).</p><p>Welcome to <strong>Rate My Poo</strong>, the ad-free revival of the classic poo-rating website. Browse real, moderator-approved submissions, give each photo a score from 1 to 10, and explore the community's favourites and funniest low scorers.</p>
-<p>Got a worthy contender? <button class="text-link" type="button" data-page="how">Learn how the ratings work</button> and <button class="text-link" type="button" data-page="guidelines">read the submission guidelines</button> before sharing your own photo. No account is required.</p><div id="viewer" aria-live="polite"><p>Loading the gallery…</p></div></div></section>
-<section class="panel page" id="list-page" hidden><h2 id="list-title">THE GALLERY</h2><div class="inner"><label for="search">Find a submission</label><input class="text-field" id="search" type="search" maxlength="80" placeholder="Search by title…"><div id="gallery" class="gallery"></div></div></section>
-<section class="panel page" id="upload-page" hidden><h2>SUBMIT YOUR POO</h2><div class="inner"><h1>Think you've got a winner?</h1><p>No account needed. Each photo is reviewed before it appears publicly.</p><form id="upload-form">
-<label for="title">Photo title (required)</label><input class="text-field" id="title" name="title" required minlength="3" maxlength="90" placeholder="The Great Escape">
-<label for="nickname">Nickname (optional)</label><input class="text-field" id="nickname" name="nickname" maxlength="35" placeholder="Anonymous">
-<label for="photo">Photo (JPEG, PNG or WebP; max 6 MB)</label><input class="text-field" id="photo" name="photo" type="file" accept="image/jpeg,image/png,image/webp" required><p class="field-hint">On your phone, you can choose an existing photo. Images are converted to WebP before storage.</p>
-<input class="honey" tabindex="-1" autocomplete="off" name="website" aria-hidden="true" type="text">
-<label class="check"><input id="agree" name="agree" type="checkbox" value="true" required> I am 18 or over, own this image, have permission to publish it and confirm it does not show an identifiable person or illegal content.</label>
-<fieldset>
-<legend>Chip in for the loo roll? 🧻</legend>
-<p class="field-hint">All three options submit your photo for approval. Choosing a tip service opens it in a new tab.</p>
-<button id="upload-submit" class="btn" type="submit">No, just upload</button>
-<button id="upload-with-tip" data-tip-url="https://ko-fi.com/ratemypoo" class="btn secondary" type="submit">Yes, open Ko-fi</button>
-<button class="btn secondary" type="submit" data-tip-url="https://buymeacoffee.com/ratemypoo">Yes, open Buy Me a Coffee</button>
-</fieldset><p id="upload-status" role="status" aria-live="polite"></p></form>
-<div class="notice"><strong>Community rule:</strong> No nudity, identifiable people, harassment, illegal content or personal information. Images may be removed without notice. We do not publish your photo until a moderator approves it.</div>
-</div></section>
-<section class="panel page" id="how-page" hidden><h2>HOW RATE MY POO WORKS</h2><div class="inner">
-<h1>Rate, browse and submit</h1>
-<p>Rate My Poo is a free, ad-free throwback to the classic internet photo-rating sites. You can browse moderator-approved poo photos, vote from 1 (awful) to 10 (magnificent), and see what the community thinks.</p>
-<h3>Rate a photo</h3>
-<p>Open <button type="button" class="text-link" data-page="home">Rate a Poo</button>, look at the picture and give it a score from 1 to 10. Each visitor gets a pseudonymous identifier to discourage repeat votes.</p>
-<h3>Find the winners (and losers)</h3>
-<p>The <button type="button" class="text-link" data-page="top">Top 20</button> highlights the highest-rated photos; the <button type="button" class="text-link" data-page="bottom">Bottom 20</button> celebrates the lowest-rated ones. Check <button type="button" class="text-link" data-page="featured">Staff Favourites</button> or <button type="button" class="text-link" data-page="new">Latest</button> for more.</p>
-<h3>Submit a contender</h3>
-<p><button type="button" class="text-link" data-page="upload">Submit Your Poo</button> with a title, an optional nickname and a JPEG, PNG or WebP photo under 6 MB. You must be at least 18, own the image or have permission to publish it, and follow the community rules.</p>
-<p>Photos are converted to WebP before storage. Only the converted image enters a private moderator queue. Approved photos become publicly visible; rejected submissions aren't published.</p>
-<p><button type="button" class="btn" data-page="upload">SUBMIT YOUR POO →</button></p>
-</div></section>
-<section class="panel page" id="guidelines-page" hidden><h2>COMMUNITY GUIDELINES</h2><div class="inner">
-<h1>Keep Rate My Poo funny and safe</h1>
-<p>Every uploaded image is moderated before it can appear in the public gallery. Be respectful of the people behind the submissions and keep private information out of photos and titles.</p>
-<h3>Allowed submissions</h3>
-<p>Original poo photos you have permission to share, with a short and non-abusive title. Submitters must be 18 or over. Upload JPEG, PNG or WebP up to 6 MB per picture.</p>
-<h3>Not allowed</h3>
-<ul><li>Identifiable people, personal information, nudity or sexual exploitation.</li><li>Harassment, threats, abuse, impersonation or scams.</li><li>Copyright infringement, illegal content, violence or harmful material.</li><li>Duplicate spam, manipulated voting or attempts to evade moderation.</li></ul>
-<h3>Privacy and reporting</h3>
-<p>Uploads are converted to WebP and embedded metadata is removed. The app does not persist the original photo. Approved images can be rated or reported; moderators review reports and can remove inappropriate content. Cloud storage providers may retain backups under their own policies.</p>
-<p>For more details about stored information, see <button type="button" class="text-link" data-page="about">About &amp; Privacy</button>.</p>
-<p><button type="button" class="btn" data-page="upload">SUBMIT YOUR POO →</button></p>
-</div></section>
-<section class="panel page" id="about-page" hidden><h2>ABOUT RATE MY POO</h2><div class="inner"><h1>Bringing the weird web back.</h1><p>A nostalgic, independent recreation inspired by the 2000s phenomenon: simple scores, hilarious titles and no adverts or trackers.</p><p>Submitters must own the rights to their photo. Submissions are privately reviewed; approved photos can be rated or reported. Anonymous nicknames are public. Photos can be removed by a moderator.</p><h3>Privacy and data</h3><p>We save your submission, nickname, ratings and a one-way pseudonymous technical identifier to limit abuse. Please don't include personal information in titles or pictures. Images have embedded metadata removed before storage.</p><p>Before public launch, the site owner must publish a contact address, full privacy policy, retention policy and takedown procedure.</p></div></section>
-<section class="panel page" id="admin-page" hidden><h2>MODERATION DESK</h2><div class="inner">
-<p id="admin-session-status" role="status" aria-live="polite">Checking this browser's moderator session…</p>
-<div id="admin-login" hidden>
-<p>Enter the moderator key to sign in. Your key is never saved in browser storage.</p>
-<form id="admin-login-form">
-<label for="admin-token">Moderator key</label><input class="text-field" id="admin-token" name="moderator-key" type="password" autocomplete="off" required placeholder="Enter moderator key">
-<label class="check"><input id="remember-browser" name="remember-browser" type="checkbox" checked> <span><strong>Remember this browser</strong><small class="field-hint admin-hint">Stay signed in for up to 30 days since your last visit. Only use this on a private computer.</small></span></label>
-<button class="btn" id="load-pending" type="submit">SIGN IN SECURELY</button>
-</form></div>
-<div id="admin-logged-in" hidden>
-<div class="admin-session-actions"><p>Signed in on this browser. The moderator key is not stored locally.</p><button class="btn secondary" id="admin-signout" type="button">SIGN OUT THIS BROWSER</button></div>
-<h3>Awaiting approval</h3><div id="pending-list" class="gallery moderator"></div><h3>Published photos</h3><div id="published-list" class="gallery moderator"></div><h3>Abuse reports</h3><div id="report-list"></div>
-</div>
-</div></section>
+<header><span aria-hidden="true">✦</span>Rate My Poo!<span aria-hidden="true">✦</span></header>
+<svg viewBox="0 0 440 210" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<g id="pine"><path fill="#29836b" d="M0 0L-25 47H-15L-36 81H-22L-47 120H47L22 81H36L15 47H25Z"/><path fill="#fff6df" d="M0 0L-16 30L-5 27L3 33L8 27L16 30Z M-15 47L-27 66L-15 61L-6 65L-1 55Z M22 81L34 100L22 96L15 101L6 91Z"/></g>
+<path id="star" fill="#ffda8b" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11"/>
+</defs>
+<use href="#pine" transform="translate(55 107) scale(.63)"/><use href="#pine" transform="translate(109 59)"/>
+<use href="#pine" transform="translate(385 107) scale(.63)"/><use href="#pine" transform="translate(331 59)"/>
+<use href="#star" x="109" y="49"/><use href="#star" x="331" y="49"/><use href="#star" x="44" y="75"/><use href="#star" x="388" y="45"/>
+<path fill="#fff6df" d="M8 184Q65 159 120 169Q225 191 314 170Q382 161 432 184Q230 226 8 184"/>
+<ellipse cx="220" cy="185" rx="94" ry="9" fill="#d0dcce"/>
+<g stroke="#402216" stroke-width="5" stroke-linejoin="round">
+<path fill="#96502c" d="M162 186C124 186 125 140 153 136Q141 109 174 98L185 74L253 71L266 98Q299 107 287 136C319 141 316 186 279 186Z"/>
+<path fill="#e64136" d="M166 93Q178 23 239 17Q278 11 294 67L266 59L259 85Z"/>
+<circle fill="#fff6df" cx="295" cy="68" r="16"/>
+<rect x="158" y="68" width="116" height="30" rx="15" fill="#fff6df" transform="rotate(-8 216 83)"/>
+</g>
+<g fill="#fff"><ellipse cx="195" cy="124" rx="13" ry="16"/><ellipse cx="245" cy="124" rx="13" ry="16"/><path d="M194 150Q220 155 246 150C239 178 201 178 194 150"/></g>
+<g fill="#352119"><circle cx="198" cy="125" r="7"/><circle cx="242" cy="125" r="7"/></g>
+<g fill="#f38569"><ellipse cx="172" cy="143" rx="10" ry="5"/><ellipse cx="268" cy="143" rx="10" ry="5"/></g>
+</svg>
+<h1>Merry Christmas <span>&amp; Happy Holidays!</span></h1>
+<hr>
+<p>The moderators are taking a festive break.</p>
+<p>Thank you all for your poos this year. You’ve kept us laughing all the way to the loo!</p>
+<footer>On to 2027!</footer>
 </main>
-<aside><section class="panel"><h2>THE POO BOARD</h2><div class="inner menu"><button data-page="home">🎯 Rate a poo</button><button data-page="top">🏆 Top 20</button><button data-page="bottom">📉 Bottom 20</button><button data-page="featured">⭐ Staff favourites</button><button data-page="new">🕒 Latest uploads</button><button data-page="upload">📸 Submit a photo</button></div></section>
-<section class="panel"><h2>POO-O-METER</h2><div class="inner meter"><strong id="total-count">—</strong><span>approved submissions</span></div></section>
-<section class="panel"><h2>NO ADS. NO NONSENSE.</h2><div class="inner"><p>All the charm of the early web. None of the flashing banners or pop-ups.</p><p class="tiny" id="api-status">Checking website connection…</p></div></section></aside>
-</div>
-<footer class="foot">RATE MY POO • AN AD-FREE REVIVAL • <button data-page="how">HOW IT WORKS</button> • <button data-page="guidelines">COMMUNITY GUIDELINES</button> • <button data-page="about">ABOUT &amp; PRIVACY</button> • Chip in for the loo roll 🧻: <a href="https://ko-fi.com/ratemypoo">Ko-fi</a> or <a href="https://buymeacoffee.com/ratemypoo">Buy Me a Coffee</a> • <button data-page="admin">MODERATOR</button></footer>
-<script src="./config.js"></script><script src="./static/site.js" defer></script>
-</body></html>
+</body>
+</html>
